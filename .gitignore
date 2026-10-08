@@ -1,0 +1,13 @@
+# Binaries and Object files
+*.exe
+*.obj
+*.o
+
+# Runtime runtime files
+data.txt
+
+# OS / Editor files
+.vscode/
+.vs/
+*.user
+Thumbs.db
